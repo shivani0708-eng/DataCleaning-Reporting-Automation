@@ -1,0 +1,13 @@
+
+Data Cleaning Report
+====================
+
+Total Records : 10
+
+Average Salary : 53800.00
+
+Maximum Salary : 62000.0
+
+Minimum Salary : 45000.0
+
+Average Experience : 3.77
